@@ -1,0 +1,10 @@
+{
+  "app_name": "Parri Voice Core",
+  "app_id": "com.parri.voicecore",
+  "version_name": "0.1.0-alpha",
+  "version_code": 1,
+  "channel": "alpha",
+  "sha256": "PENDING_RELEASE_CHECKSUM",
+  "min_android_sdk": 26,
+  "release_notes_url": "./CHANGELOG.md"
+}
